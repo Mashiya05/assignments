@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Float and Clear</title>
+    <!-- float property is used to wrap text around elements or create layouts -->
+     <!-- Clear property manages the vertical flow of subsequent elements so they do not sit next to floated content -->
+      <!-- clear properties: right,left,both -->
+      <style>
+        #parent{
+            width:600px;
+            height:700px;
+            background-color: aqua;
+            padding:20px;
+        }
+        #c1{
+            width: 150px;
+            height:150px;
+            background-color: violet;
+            float: left;
+        }
+        #c2{
+            width:150px;
+            height:150px;
+            background-color: rgb(207, 236, 121);
+            float:left;
+        }
+        #c3{
+            width:150px;
+            height:150px;
+            background-color: brown;
+            float: left;
+            /* margin-left: 40px; */
+            clear:left;
+            margin-top: 20px;
+
+            
+
+        }
+        #c4{
+            width:150px;
+            height:150px;
+            background-color: brown;
+            clear: left;
+            margin-top: 20px;
+            float: right;
+
+
+        }
+            
+        p{
+            clear:left;
+        }
+      </style>
+</head>
+<body>
+    <div id="parent">
+         <div id="c1"> </div>
+         <p>This is Shaik Ujala Mashiya,from 3rd year CSE Department,SKUCET,Andhra Pradesh. I had completed my SSC in AP Model School,Dhone and I had 
+            completed my Intermediate in MOdel Junior College in Dhone.Thank you </p>
+            <div id="c2"></div>
+            <div id="c3"></div>
+            <div id="c4"></div>
+    </div>
+</body>
+</html>
